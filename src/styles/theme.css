@@ -1,0 +1,100 @@
+:root {
+  /* Core Butter Yellow x Royal Iris Design System */
+  --bg-deep: #120D24;
+  --iris-royal: #2E1A6B;
+  --iris-secondary: #4B2E83;
+  --sunlight: #FFFD96;
+  --gold-accent: #FFD166;
+  --cream-surface: #FFFED6;
+  --victory-gold: #D4AF37;
+
+  /* Extended Theme Surfaces & Tokens */
+  --bg-twilight: #1A1236;
+  --surface-panel: rgba(34, 21, 78, 0.88);
+  --surface-card: rgba(46, 26, 107, 0.62);
+  --surface-card-hover: rgba(75, 46, 131, 0.72);
+  --surface-cream-soft: rgba(255, 254, 214, 0.08);
+  --border-subtle: rgba(255, 209, 102, 0.22);
+  --border-strong: rgba(255, 253, 150, 0.52);
+
+  /* Typography */
+  --font-display: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  --font-body: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Roboto', sans-serif;
+
+  /* Text Tokens */
+  --text-primary: #FFFED6;
+  --text-secondary: #DCD4F5;
+  --text-muted: #A99CD4;
+  --text-dark: #120D24;
+
+  /* Semantic Accents */
+  --accent-danger: #FF6B7A;
+  --accent-warning: #FFB74D;
+  --accent-success: #9BF6A8;
+  --accent-obsidian: #9E7BFF;
+
+  /* Elevation & Glow */
+  --shadow-card: 0 18px 46px rgba(8, 4, 20, 0.56);
+  --shadow-gold: 0 0 24px rgba(255, 209, 102, 0.28);
+  --shadow-sunlight: 0 0 36px rgba(255, 253, 150, 0.38);
+
+  /* Spacing & Radii */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--sunlight);
+  outline-offset: 3px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.display-title {
+  font-family: var(--font-display);
+  letter-spacing: 0.04em;
+  color: var(--cream-surface);
+  text-shadow: 0 2px 18px rgba(255, 209, 102, 0.32);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(180deg, var(--cream-surface) 0%, var(--sunlight) 48%, var(--gold-accent) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 12px rgba(212, 175, 55, 0.28));
+}

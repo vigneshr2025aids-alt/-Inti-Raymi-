@@ -1,0 +1,104 @@
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes spinSlowReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes sunPulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 12px rgba(255, 253, 150, 0.35));
+    transform: scale(1);
+  }
+  50% {
+    filter: drop-shadow(0 0 26px rgba(255, 209, 102, 0.68));
+    transform: scale(1.03);
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes starPop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-18deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.16) rotate(4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.anim-fade-in {
+  animation: fadeSlideUp 0.28s ease-out both;
+}
+
+.anim-spin-slow {
+  animation: spinSlow 36s linear infinite;
+}
+
+.anim-spin-reverse {
+  animation: spinSlowReverse 24s linear infinite;
+}
+
+.anim-sun-pulse {
+  animation: sunPulse 3.6s ease-in-out infinite;
+}
+
+.anim-star-pop {
+  display: inline-block;
+  animation: starPop 0.42s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-fade-in,
+  .anim-spin-slow,
+  .anim-spin-reverse,
+  .anim-sun-pulse,
+  .anim-star-pop {
+    animation: none !important;
+  }
+
+  .btn,
+  .level-card {
+    transition: none !important;
+  }
+}
+
+[data-reduced-motion='true'] .anim-fade-in,
+[data-reduced-motion='true'] .anim-spin-slow,
+[data-reduced-motion='true'] .anim-spin-reverse,
+[data-reduced-motion='true'] .anim-sun-pulse,
+[data-reduced-motion='true'] .anim-star-pop {
+  animation: none !important;
+}
+
+[data-reduced-motion='true'] .btn,
+[data-reduced-motion='true'] .level-card {
+  transition: none !important;
+}
